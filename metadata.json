@@ -1,0 +1,6 @@
+{
+  "name": "Jazz — Yasmine Kadi's Assistant",
+  "description": "Minimalist ethereal portfolio and real-time voice assistant Jazz for Yasmine Kadi, fluent in English, French, Arabic, and basic Korean.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
